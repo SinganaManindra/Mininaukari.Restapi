@@ -27,6 +27,7 @@ public class JobController {
 		return jobService.postJob(job);
 	}
 
+	
 	@PostMapping("/insertUser")
 	User createUserInfo(@RequestBody User user) {
 		return jobService.createUser(user);
